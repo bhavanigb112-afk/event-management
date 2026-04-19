@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ✦ EventFlow — Event Management Agency Website
 
 A dynamic, dark-luxury event agency website built with **React + Vite + React Router v6**.
@@ -145,3 +146,7 @@ All content lives in **`src/data/siteData.js`**:
 | `≤ 1024px` | 2-col portfolio grid, stacked event detail |
 | `≤ 900px` | Hamburger menu, stacked contact grid |
 | `≤ 600px` | Single-column everything, reduced padding |
+=======
+# event-management
+bgb
+>>>>>>> 0d37b892269a972e1bab2b1fc06e39b7
